@@ -1,0 +1,3 @@
+mcp[cli]>=1,<2
+oracledb>=3,<5
+python-dotenv>=1,<2
