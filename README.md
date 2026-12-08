@@ -112,5 +112,5 @@ npx --yes @modelcontextprotocol/inspector --cli \
 - [ ] Confirm the DBA connection details, network access, account grants, and TCP or encryption requirements.
 - [ ] Fetch rows from an approved test view using the local diagnostic.
 - [ ] Enable the approved view and repeat the preview from an interactive Claude Code session.
-
+[![M8ven Score](https://m8ven.ai/badge/mcp/leadermalang-claude-mcp-oracle-server-ddmjs8?v=4c8ea0c78be0a28965179f8601f1fd0f)](https://m8ven.ai/mcp/leadermalang-claude-mcp-oracle-server-ddmjs8?s=readme)
 The current MVP covers view discovery and previews. Dynamic filters and aggregations, business reports, charts, and role-based access are later roadmap items. Before exposing views with wide text or LOB columns, review payload size and formatting. The server limits rows and converts values to strings, with no total response-size cap or explicit LOB content handling.
